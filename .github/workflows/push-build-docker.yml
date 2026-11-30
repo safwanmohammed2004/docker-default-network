@@ -17,6 +17,11 @@ jobs:
         - name: check login status
           if: success()
           run: echo "docker login successfully"
+        - name: Build and push
+          uses: docker/build-push-action@v7
+          with:
+            push: true
+            tags: safwan2004/flask-project-using-actions:latest
         
         
 
